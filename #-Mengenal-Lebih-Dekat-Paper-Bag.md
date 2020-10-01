@@ -1,5 +1,5 @@
 # Mengenal Lebih Dekat Paper Bag
-[http://www.paperbagone.com/wp-content/uploads/2020/09/paper-bag.png](Paper Bag Murah)
+
 Paper Bag waktu ini merupakan keliru satu kantong yang digemari, paper bag ini bukan merupakan tipe tas fashion, tapi lebih ke tas serbaguna. Penggunaannya dinilai lebih ramah lingkungan daripada kantong plastik.
 
 Paper bag adalah tas simple berbahan basic kertas. Kertas yang digunakan pun merupakan tipe kertas kertas khusus layaknya kertas white kraft, brown kraft atau art carton. Meskipun berbahan basic kertas, paper bag mempunyai daya tahan yang terbilang lumayan baik.
