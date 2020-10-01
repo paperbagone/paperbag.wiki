@@ -1,4 +1,5 @@
 # Mengenal Lebih Dekat Paper Bag
+![https://pimg.chirpstory.com/535a8edcf193b9a21ae96608d99a5788c52dffd9/687474703a2f2f7777772e70617065726261676f6e652e636f6d2f77702d636f6e74656e742f75706c6f6164732f323032302f30392f70617065722d6261672e706e67](Paper Bag Murah)
 Paper Bag waktu ini merupakan keliru satu kantong yang digemari, paper bag ini bukan merupakan tipe tas fashion, tapi lebih ke tas serbaguna. Penggunaannya dinilai lebih ramah lingkungan daripada kantong plastik.
 
 Paper bag adalah tas simple berbahan basic kertas. Kertas yang digunakan pun merupakan tipe kertas kertas khusus layaknya kertas white kraft, brown kraft atau art carton. Meskipun berbahan basic kertas, paper bag mempunyai daya tahan yang terbilang lumayan baik.
